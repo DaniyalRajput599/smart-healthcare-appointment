@@ -1,0 +1,59 @@
+{
+  "brand": {
+    "name": "ہیلتھ کیئر",
+    "tagline": "طبی نگہداشت اور قطار کا انتظام"
+  },
+  "nav": {
+    "dashboard": "ڈیش بورڈ",
+    "appointments": "ملاقاتیں",
+    "doctors": "ڈاکٹرز",
+    "prescriptions": "نسخہ جات",
+    "invoices": "بلز اور رسیدیں",
+    "liveQueue": "لائیو قطار",
+    "schedule": "اوقات کار",
+    "patients": "مریضوں کی فہرست",
+    "walkInDesk": "واک اِن ڈیسک",
+    "staff": "عملہ",
+    "departments": "شعبہ جات",
+    "reports": "رپورٹس",
+    "settings": "ترتیبات",
+    "logout": "لاگ آؤٹ"
+  },
+  "roles": {
+    "patient": "مریض",
+    "doctor": "ڈاکٹر",
+    "receptionist": "ریسیپشنسٹ",
+    "admin": "ایڈمنسٹریٹر",
+    "switchRole": "کردار تبدیل کریں",
+    "activeRole": "فعال کردار"
+  },
+  "common": {
+    "search": "ڈاکٹر، ملاقات یا ریکارڈ تلاش کریں...",
+    "notifications": "اطلاعات",
+    "bookAppointment": "ملاقات بک کریں",
+    "viewAll": "سب دیکھیں",
+    "status": "حالت",
+    "actions": "اقدامات",
+    "filter": "فلٹر",
+    "loading": "لوڈ ہو رہا ہے...",
+    "error": "کوئی خرابی پیش آئی ہے",
+    "retry": "دوبارہ کوشش کریں",
+    "noData": "کوئی ریکارڈ نہیں ملا",
+    "cancel": "منسوخ کریں",
+    "confirm": "تصدیق کریں",
+    "save": "محفوظ کریں",
+    "lightMode": "لائٹ موڈ",
+    "darkMode": "ڈارک موڈ",
+    "language": "زبان"
+  },
+  "queue": {
+    "liveQueue": "لائیو قطار",
+    "yourToken": "آپ کا ٹوکن",
+    "nowServing": "اب حاضر ہوں",
+    "peopleAhead": "آگے افراد",
+    "estimatedWait": "متوقع انتظار",
+    "checkIn": "میں پہنچ گیا / چیک اِن",
+    "checkedIn": "چیک اِن مکمل",
+    "waitingRoom": "ویٹنگ روم اسکرین"
+  }
+}

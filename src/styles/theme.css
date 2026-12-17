@@ -1,0 +1,119 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: #F6FAFA;
+    --foreground: #0F172A;
+
+    --card: #FFFFFF;
+    --card-foreground: #0F172A;
+
+    --popover: #FFFFFF;
+    --popover-foreground: #0F172A;
+
+    --primary: #0D9488;
+    --primary-foreground: #FFFFFF;
+    --primary-hover: #0F766E;
+    --primary-light: #CCFBF1;
+
+    --secondary: #0F172A;
+    --secondary-foreground: #FFFFFF;
+    --secondary-light: #F1F5F9;
+
+    --muted: #F1F5F9;
+    --muted-foreground: #64748B;
+
+    --accent: #F8FAFC;
+    --accent-foreground: #0F172A;
+    --accent-amber: #F59E0B;
+    --accent-red: #EF4444;
+    --accent-green: #10B981;
+
+    --destructive: #EF4444;
+    --destructive-foreground: #FFFFFF;
+
+    --border: #E2E8F0;
+    --input: #E2E8F0;
+    --ring: #0D9488;
+  }
+
+  .dark {
+    --background: #0A0F1D;
+    --foreground: #F8FAFC;
+
+    --card: #111827;
+    --card-foreground: #F8FAFC;
+
+    --popover: #111827;
+    --popover-foreground: #F8FAFC;
+
+    --primary: #14B8A6;
+    --primary-foreground: #042F2E;
+    --primary-hover: #0D9488;
+    --primary-light: #134E4A;
+
+    --secondary: #1E293B;
+    --secondary-foreground: #F8FAFC;
+    --secondary-light: #334155;
+
+    --muted: #1E293B;
+    --muted-foreground: #94A3B8;
+
+    --accent: #1E293B;
+    --accent-foreground: #F8FAFC;
+    --accent-amber: #FBBF24;
+    --accent-red: #F87171;
+    --accent-green: #34D399;
+
+    --destructive: #F87171;
+    --destructive-foreground: #FFFFFF;
+
+    --border: #1F2937;
+    --input: #1F2937;
+    --ring: #14B8A6;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    color: var(--foreground);
+    background-color: var(--background);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    letter-spacing: -0.02em;
+  }
+
+  /* RTL typography support */
+  [dir="rtl"] {
+    font-family: 'Noto Nastaliq Urdu', 'Noto Sans Arabic', 'Inter', sans-serif;
+  }
+
+  [dir="rtl"] h1, [dir="rtl"] h2, [dir="rtl"] h3, [dir="rtl"] h4 {
+    font-family: 'Noto Nastaliq Urdu', 'Noto Sans Arabic', sans-serif;
+    line-height: 1.6;
+  }
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 9999px;
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: #334155;
+}

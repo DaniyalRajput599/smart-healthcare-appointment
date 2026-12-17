@@ -1,0 +1,59 @@
+{
+  "brand": {
+    "name": "Healthcare",
+    "tagline": "Medical Care & Queue Management"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "appointments": "Appointments",
+    "doctors": "Doctors",
+    "prescriptions": "Prescriptions",
+    "invoices": "Invoices",
+    "liveQueue": "Live Queue",
+    "schedule": "Schedule",
+    "patients": "Patients",
+    "walkInDesk": "Walk-in Desk",
+    "staff": "Staff",
+    "departments": "Departments",
+    "reports": "Reports",
+    "settings": "Settings",
+    "logout": "Log Out"
+  },
+  "roles": {
+    "patient": "Patient",
+    "doctor": "Doctor",
+    "receptionist": "Receptionist",
+    "admin": "Administrator",
+    "switchRole": "Switch Role",
+    "activeRole": "Active Role"
+  },
+  "common": {
+    "search": "Search anything (doctors, appointments, records)...",
+    "notifications": "Notifications",
+    "bookAppointment": "Book Appointment",
+    "viewAll": "View All",
+    "status": "Status",
+    "actions": "Actions",
+    "filter": "Filter",
+    "loading": "Loading data...",
+    "error": "An error occurred",
+    "retry": "Try Again",
+    "noData": "No records found",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save Changes",
+    "lightMode": "Light Mode",
+    "darkMode": "Dark Mode",
+    "language": "Language"
+  },
+  "queue": {
+    "liveQueue": "Live Queue",
+    "yourToken": "Your Token",
+    "nowServing": "Now Serving",
+    "peopleAhead": "People Ahead",
+    "estimatedWait": "Estimated Wait",
+    "checkIn": "I'm Here / Check-In",
+    "checkedIn": "Checked In",
+    "waitingRoom": "Waiting Room Display"
+  }
+}

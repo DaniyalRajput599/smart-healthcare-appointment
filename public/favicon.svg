@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <linearGradient id="hc-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D9488" />
+      <stop offset="100%" stop-color="#0F766E" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.15" />
+    </filter>
+  </defs>
+  <!-- Squircle Background -->
+  <rect width="48" height="48" rx="14" fill="url(#hc-grad)" filter="url(#shadow)" />
+  
+  <!-- Subtle inner glow/border -->
+  <rect x="1" y="1" width="46" height="46" rx="13" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1.5" />
+  
+  <!-- Combined Medical Cross + ECG Heart Pulse Path -->
+  <!-- Vertical Bar of Medical Cross -->
+  <rect x="21" y="10" width="6" height="28" rx="3" fill="#FFFFFF" fill-opacity="0.25" />
+  
+  <!-- Horizontal Pulse Wave in Clean Solid White -->
+  <path d="M 9 24 L 17 24 L 20 18 L 24 30 L 28 14 L 31 24 L 39 24" 
+        stroke="#FFFFFF" 
+        stroke-width="3" 
+        stroke-linecap="round" 
+        stroke-linejoin="round" />
+  
+  <!-- Accent heart pulse ping dot -->
+  <circle cx="28" cy="14" r="2.2" fill="#34D399" />
+</svg>
