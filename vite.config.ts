@@ -37,3 +37,10 @@ export default defineConfig({
     host: true,
   },
 });
+import { defineConfig } from 'vite'
+import react from '@vitejs/plugin-react'
+
+export default defineConfig({
+  base: '/smart-healthcare-appointment/',
+  plugins: [react()],
+})
